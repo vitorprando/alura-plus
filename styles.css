@@ -1,0 +1,18 @@
+:root {
+  --branco-primario: #FFF;
+  --cinza-secundario: #C0C0C0;
+  --botao-azul: #167BF7;
+  --fundo: #00030C;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    color: var(--branco-primario);
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--fundo);
+}
