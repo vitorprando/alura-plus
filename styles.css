@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 :root {
   --branco-primario: #FFF;
   --cinza-secundario: #C0C0C0;
@@ -16,6 +18,7 @@
 body {
     box-sizing: border-box;
     background-color: var(--fundo);
+    margin: 0% 10% 0% 10%;
 }
 
 .container {
@@ -24,14 +27,14 @@ body {
     grid-template-columns: 50% 50%;
 }
 
-.container__principal {
+.header {
     background-image: url('img/Background.png');
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
 }
 
-.container__descricao {
+.descritivo {
     text-align: left;
 
     & h2 {
@@ -41,7 +44,7 @@ body {
 }
 
 .subcontainer {
-    margin: 10% 20%;
+    margin: 5%;
     align-self: center;
     align-items: center;
     text-align: center;
@@ -50,11 +53,7 @@ body {
     max-width: 700px;
 }
 
-.subcontainer__secundario {
-    margin: 10%;
-}
-
-.botao {
+.botao__primario {
     width: 100%;
     background-color: var(--botao-azul);
     color: var(--branco-primario);
@@ -66,21 +65,38 @@ body {
 }
 
 .botao__secundario {
+    width: 100%;
     background-color: transparent;
     color: var(--branco-primario);
+    text-decoration: none;
+    padding: 1em 1.5em;
     border: 2px solid var(--branco-primario);
+    border-radius: 10px;
+    margin-bottom: 1em;
+    text-align: center;
 }
 
-.asterisco {
+.botao__inline {
+    display: inline-block;
+    background-color: var(--botao-azul);
+    color: var(--branco-primario);
+    text-decoration: none;
+    padding: 1em 1.5em;
+    border-radius: 10px;
+    margin: 1em 0;
+    text-align: center;
+}
+
+.adendo {
     color: var(--cinza-secundario);
     font-size: 0.85em;
 }
 
-.imagem {
+.imagem__principal {
     padding: 3em 0;
 }
 
-.imagem__secundario {
+.imagem__secundaria {
     padding: 0;
     width: 100%;
 }
